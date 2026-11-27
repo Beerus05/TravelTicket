@@ -91,17 +91,17 @@ export default function OnboardingScreen() {
           br="$4"
           onPress={() => router.replace('/(auth)/login')}
         >
-          <Text color="#FFFFFF" fontWeight="900" fontSize="$3.5">
+          <Text color="#FFFFFF" fontWeight="900" fontSize={15}>
             Bắt đầu trải nghiệm ➔
           </Text>
         </Button>
 
         {/* Thông tin sinh viên thực hiện IUH */}
         <YStack ai="center" gap="$1" pt="$1">
-          <Text fontSize="$2" color="#64748B" ta="center">
-            SV1: <Text fontWeight="700" color="#0F172A">Nguyễn Đình Phi</Text> (21012345)
+          <Text fontSize={12} color="#64748B" ta="center">
+            SV1: <Text fontWeight="700" color="#0F172A">Nguyễn Đình Phi</Text> (23633271)
           </Text>
-          <Text fontSize="$2" color="#64748B" ta="center">
+          <Text fontSize={12} color="#64748B" ta="center">
             SV2: <Text fontWeight="700" color="#0F172A">Vũ Trần Đức Nghĩa</Text> (23637711) • IUH
           </Text>
         </YStack>

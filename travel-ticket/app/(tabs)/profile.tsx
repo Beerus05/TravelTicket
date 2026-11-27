@@ -125,29 +125,29 @@ export default function ProfileScreen() {
           </Text>
 
           <XStack jc="space-between">
-            <Text color={isDark ? '#94A3B8' : '#64748B'} fontSize="$2.5">SV1 (Trưởng nhóm):</Text>
-            <Text fontWeight="700" fontSize="$2.5" color={isDark ? '#F8FAFC' : '#0F172A'}>
-              Nguyễn Đình Phi (21012345)
+            <Text color={isDark ? '#94A3B8' : '#64748B'} fontSize={13}>SV1 (Trưởng nhóm):</Text>
+            <Text fontWeight="700" fontSize={13} color={isDark ? '#F8FAFC' : '#0F172A'}>
+              Nguyễn Đình Phi (23633271)
             </Text>
           </XStack>
 
           <XStack jc="space-between">
-            <Text color={isDark ? '#94A3B8' : '#64748B'} fontSize="$2.5">SV2 (Thành viên):</Text>
-            <Text fontWeight="700" fontSize="$2.5" color={isDark ? '#F8FAFC' : '#0F172A'}>
+            <Text color={isDark ? '#94A3B8' : '#64748B'} fontSize={13}>SV2 (Thành viên):</Text>
+            <Text fontWeight="700" fontSize={13} color={isDark ? '#F8FAFC' : '#0F172A'}>
               Vũ Trần Đức Nghĩa (23637711)
             </Text>
           </XStack>
 
           <XStack jc="space-between">
-            <Text color={isDark ? '#94A3B8' : '#64748B'} fontSize="$2.5">Trường:</Text>
-            <Text fontWeight="600" fontSize="$2.5" color={isDark ? '#F8FAFC' : '#0F172A'}>
+            <Text color={isDark ? '#94A3B8' : '#64748B'} fontSize={13}>Trường:</Text>
+            <Text fontWeight="600" fontSize={13} color={isDark ? '#F8FAFC' : '#0F172A'}>
               ĐH Công nghiệp TP.HCM (IUH)
             </Text>
           </XStack>
 
           <XStack jc="space-between">
-            <Text color={isDark ? '#94A3B8' : '#64748B'} fontSize="$2.5">Công nghệ:</Text>
-            <Text fontWeight="600" fontSize="$2.5" color={isDark ? '#F8FAFC' : '#0F172A'}>
+            <Text color={isDark ? '#94A3B8' : '#64748B'} fontSize={13}>Công nghệ:</Text>
+            <Text fontWeight="600" fontSize={13} color={isDark ? '#F8FAFC' : '#0F172A'}>
               Expo + Tamagui + Redux + TanStack
             </Text>
           </XStack>
@@ -161,7 +161,7 @@ export default function ProfileScreen() {
           br="$4"
           onPress={handleLogout}
         >
-          <Text color="#FFFFFF" fontWeight="bold" fontSize="$3.5">
+          <Text color="#FFFFFF" fontWeight="bold" fontSize={15}>
             🚪 Đăng xuất tài khoản
           </Text>
         </Button>
