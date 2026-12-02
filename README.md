@@ -1,7 +1,8 @@
 # 🎫 TRAVEL TICKET - ỨNG DỤNG ĐẶT VÉ DU LỊCH & TRỢ LÝ SĂN VÉ THÔNG MINH
 
 > **Đồ án môn học:** Lập trình Thiết bị Di động (Mobile Application Development)  
-> **Sinh viên thực hiện:** Nguyễn Đình Phi (MSSV: 21012345)  
+> **Sinh viên thực hiện:** Nguyễn Đình Phi (MSSV: 23633271)
+> **Sinh viên thực hiện:** Vũ Trần Đức Nghĩa (MSSV: 23637711) 
 > **Đơn vị đào tạo:** Trường Đại học Công Nghiệp TP. Hồ Chí Minh (IUH) - Khoa Công nghệ Thông tin  
 > **Nền tảng:** React Native, Expo SDK 58, Expo Router, Tamagui Framework  
 
